@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../static/css/bk3.css">
+</head>
+<body>
+    <div class="wrapper">
+        <div class="header">
+            <div class="dir">
+                <a href="#">Home</a>
+                <a href="#">Products</a>
+                <a href="#">Support</a>
+                <a href="#">Contact us</a>
+            </div>
+        </div>
+        <div class="Product">
+            <h3>{{ pro.name }}</h3>
+            <form class="pinfo" action="" method="post">
+                <div class="black">
+                    <img src="{{ pro.imageurl }}" alt="">
+                </div>
+                <div class="text">
+                    <h4 class="price">Price: ${{ pro.price }}</h4>
+                    <h4 class="desc">{{ pro.detail1 }}</h4>
+                </div>
+                <input type="text" placeholder="New Price" id="np" name="np">
+                <input type="text" placeholder="New Description" id="nd" name="nd">
+                <input type="submit" value="Submit" id="submit">
+            </form>
+        </div>
+
+
+        <div class="end">
+            <div class="left">
+                <h3>
+                    Nulla commodo
+                </h3>
+                <h4>sdkjf ksjn ksdfks  fnksfj lsf k jldksfjls fjlsfj lsj sldlkfj
+                    sls l stg sdfgawer adfe rwg
+                </h4>
+            </div>
+            <div class="right">
+                <h3>
+                    Social
+                </h3>
+                <div class="medias">
+                    <a href="#"></a>
+                    <a href="#"></a>
+                    <a href="#"></a>
+                    <a href="#"></a>
+                </div>
+            </dib>
+        </div>
+    </div>
+
+</body>
+</html>

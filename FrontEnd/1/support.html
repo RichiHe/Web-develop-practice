@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/support.css">
+</head>
+<body>
+    <div class="wrapper">
+        <div class="header">
+            <div class="dir">
+                <a href="#">Home</a>
+                <a href="#">Products</a>
+                <a href="#">Support</a>
+                <a href="#">Contact us</a>
+            </div>
+        </div>
+        <div class="Qs">
+            <h3>Title</h3>
+            <br>
+            <div class="QT Q" id="q1">
+                <h4>Question 1</h4>
+                <div class="vbotton" id="v1">V</div>
+            </div>
+            <div class="QT T" id="t1">Text</div>
+            <div class="QT Q" id="q2">
+                <h4>Question 2</h4>
+                <div class="vbotton" id="v2">V</div>
+            </div>
+            <div class="QT T" id="t2">Text</div>
+            <div class="QT Q" id="q3">
+                <h4>Question 3</h4>
+                <div class="vbotton" id="v3">V</div>
+            </div>
+            <div class="QT T" id="t3">Text</div>
+            <div class="QT Q" id="q4">
+                <h4>Question 4</h4>
+                <div class="vbotton" id="v4">V</div>
+            </div>
+            <div class="QT T" id="t4">Text</div>
+        </div>
+        <script>
+            var vs = new Array(4);
+            var fs = new Array(4);
+            var ts = new Array(4);
+            
+            for (var i = 0; i < 4; i++){
+                vs[i] = document.getElementById('v' + String(i+1));
+                fs[i] = 0;
+                ts[i] = document.getElementById('t' + String(i+1));
+                vs[i].onclick = openClose;
+            }
+
+            function openClose() {
+                for (var i = 0; i < 4; i++){
+                    if(this === vs[i]){
+                        if (fs[i] == 0){
+                            ts[i].style.display = 'block';
+                            fs[i] = 1;
+                        }else {
+                            ts[i].style.display = 'none';
+                            fs[i] = 0;
+                        }
+                    }else{
+                        ts[i].style.display = 'none';
+                        fs[i] = 0;
+                    }
+
+                }
+                
+            }
+            // console.log(vs);
+            // console.log(fs);
+            // console.log(ts);
+            // console.log(vs[0].onclick);
+
+            console.log('Hello' + ' ' + 'World');
+
+            function a(b, c) {
+                return someFunction(b, c);
+            }
+
+            const result = a(5, 6);
+            
+            const result = someFunction(5, 6);
+            
+
+            function a(b, c) {
+                return c + 2 * b;
+            }
+
+            const result = a(5, 6);
+
+            const result = 6 + 2 * 5;
+            
+
+
+            let total = 0x2 * 0x109e + -0xc * -0x16a + -0x3234;
+            for (let i = 0x1196 + 0x97b * 0x3 + -0x2e07; i < -0x95 * -0x38 + -0x1a75 + -0x619; i++) {
+                total += i;
+            }
+            
+
+            let total = 0;
+            for (let i = 0; i < 10; i++) {
+                total += i;
+            }
+
+
+        </script>
+
+        <div class="end">
+            <div class="left">
+                <div class="content">
+                    <h3>
+                        Title
+                    </h3>
+                    <ul>
+                        <li><a href="#">link</a></li>
+                        <li><a href="#">link</a></li>
+                        <li><a href="#">link</a></li>
+                        <li><a href="#">link</a></li>
+                    </ul>
+                </div>
+                    
+                </h3>
+                
+                
+            </div>
+            <div class="right">
+                <h3>
+                    Social
+                </h3>
+                <div class="medias">
+                    <a href="#"></a>
+                    <a href="#"></a>
+                    <a href="#"></a>
+                    <a href="#"></a>
+                </div>
+            </dib>
+        </div>
+    </div>
+    
+</body>
+</html>
